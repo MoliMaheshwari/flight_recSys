@@ -1,0 +1,27 @@
+# Data (too large for GitHub)
+dataset/*.parquet
+data/processed/*.parquet
+*.parquet
+
+# Models
+models/*.pkl
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# MLflow / Optuna
+mlruns/
+*.db
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

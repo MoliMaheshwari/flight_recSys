@@ -1,0 +1,46 @@
+{
+  "policies": [
+    {
+      "company_id": 57323,
+      "name": "TechCorp Global",
+      "max_price": 15000,
+      "allowed_cabin_classes": [1, 2],
+      "preferred_airlines": ["SU", "S7"],
+      "blocked_airlines": [],
+      "no_red_eye": true,
+      "max_stops": 1,
+      "require_refundable": false,
+      "budget_weight": 0.5,
+      "time_weight": 0.3,
+      "comfort_weight": 0.2
+    },
+    {
+      "company_id": 12345,
+      "name": "Consulting Partners LLC",
+      "max_price": 25000,
+      "allowed_cabin_classes": [1, 2, 3],
+      "preferred_airlines": ["SU", "S7", "LH", "BA"],
+      "blocked_airlines": [],
+      "no_red_eye": false,
+      "max_stops": 2,
+      "require_refundable": true,
+      "budget_weight": 0.3,
+      "time_weight": 0.4,
+      "comfort_weight": 0.3
+    },
+    {
+      "company_id": 99999,
+      "name": "Budget Travel Corp",
+      "max_price": 8000,
+      "allowed_cabin_classes": [1],
+      "preferred_airlines": [],
+      "blocked_airlines": [],
+      "no_red_eye": false,
+      "max_stops": 3,
+      "require_refundable": false,
+      "budget_weight": 0.7,
+      "time_weight": 0.2,
+      "comfort_weight": 0.1
+    }
+  ]
+}

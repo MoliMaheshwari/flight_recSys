@@ -1,0 +1,68 @@
+{
+  "personas": [
+    {
+      "id": "executive",
+      "name": "Executive",
+      "description": "Shortest time, refundable, preferred airline, business class",
+      "preferred_cabin": 2,
+      "preferred_airlines": ["SU", "S7", "LH", "BA", "EK"],
+      "weights": {
+        "price":      0.05,
+        "duration":   0.35,
+        "cabin":      0.30,
+        "morning":    0.05,
+        "direct":     0.10,
+        "refundable": 0.10,
+        "airline":    0.05
+      }
+    },
+    {
+      "id": "consultant",
+      "name": "Consultant",
+      "description": "Morning departure, flexible, few layovers, mid-price",
+      "preferred_cabin": 1,
+      "preferred_airlines": ["S7", "SU"],
+      "weights": {
+        "price":      0.20,
+        "duration":   0.20,
+        "cabin":      0.10,
+        "morning":    0.25,
+        "direct":     0.15,
+        "refundable": 0.05,
+        "airline":    0.05
+      }
+    },
+    {
+      "id": "sales",
+      "name": "Sales",
+      "description": "Cheapest, same-day return, quick turnaround",
+      "preferred_cabin": 1,
+      "preferred_airlines": [],
+      "weights": {
+        "price":      0.50,
+        "duration":   0.20,
+        "cabin":      0.00,
+        "morning":    0.10,
+        "direct":     0.15,
+        "refundable": 0.00,
+        "airline":    0.05
+      }
+    },
+    {
+      "id": "engineer",
+      "name": "Engineer",
+      "description": "Balanced cost/convenience, direct flights preferred",
+      "preferred_cabin": 1,
+      "preferred_airlines": [],
+      "weights": {
+        "price":      0.30,
+        "duration":   0.25,
+        "cabin":      0.05,
+        "morning":    0.05,
+        "direct":     0.25,
+        "refundable": 0.05,
+        "airline":    0.05
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "tradeoffs": {
+    "cost_vs_convenience": {
+      "description": "Slider: 0=cheapest, 1=most convenient",
+      "default": 0.5,
+      "cost_weight_at_0": 0.8,
+      "cost_weight_at_1": 0.1,
+      "convenience_weight_at_0": 0.1,
+      "convenience_weight_at_1": 0.8
+    },
+    "policy_vs_flexibility": {
+      "description": "Slider: 0=strict policy, 1=full flexibility",
+      "default": 0.5,
+      "policy_weight_at_0": 0.9,
+      "policy_weight_at_1": 0.1
+    },
+    "time_vs_price": {
+      "description": "Slider: 0=cheapest, 1=fastest",
+      "default": 0.5,
+      "price_weight_at_0": 0.7,
+      "price_weight_at_1": 0.1,
+      "duration_weight_at_0": 0.1,
+      "duration_weight_at_1": 0.7
+    }
+  },
+  "final_score_weights": {
+    "ml_score":     0.50,
+    "policy_score": 0.25,
+    "persona_score": 0.25
+  }
+}
